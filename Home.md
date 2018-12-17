@@ -1,1 +1,1 @@
-Welcome to the AliDatatableBundle wiki! By: MOHAMMED ISRAIL
+Welcome to the AliDatatableBundle wiki!
